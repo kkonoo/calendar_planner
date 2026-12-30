@@ -1003,7 +1003,7 @@ span.cl-text { cursor: text; user-select: none; word-break: break-word; }
   /* 상단 (일상노트처럼): 1줄 보기 탭 + 오른쪽 끝 계정·테마·설정 → 2줄 날짜(보드·목록·루틴은 제목 + 바로 옆 담당·기록/통계) + 오른쪽 끝 검색 버튼
      → 개인·공유·담당(달력) → 검색칸(돋보기를 눌렀을 때만) */
   .topbar { gap: 10px 6px; padding: 0 6px 10px 12px; }
-  .tabs { order: -2; height: 48px; gap: 20px; margin-right: 0; }
+  .tabs { order: -2; height: 48px; gap: clamp(12px, 4vw, 20px); margin-right: 0; } /* 좁은 폰(360px)에서도 로그인·◐·설정이 같은 줄에 */
   .topbar::before { content: ""; order: 1; flex-basis: 100%; } /* 보이지 않는 줄바꿈: 첫 줄 끊기 */
   .view-title { display: block; }
   .view-title, .nav, #searchBtn { order: 2; margin-top: -10px; } /* 빈 줄 때문에 한 번 더 생기는 줄 간격(10px)만큼 위로 */
